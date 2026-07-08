@@ -1,4 +1,5 @@
 # ☄️ NASA Asteroid Hazard Predictor
+### 🎓 YBI Foundation Internship Project
 
 Planetary defense machine learning classification model built on NASA telemetry observations to identify potentially hazardous Near-Earth Objects (NEOs).
 
@@ -26,7 +27,7 @@ This project, **"NASA Asteroid Hazard Predictor Using Machine Learning,"** was u
 | `relative_velocity`| float | Velocity of the asteroid relative to Earth (km/h) |
 | `miss_distance` | float | Distance by which the asteroid is predicted to miss Earth (km) |
 | `absolute_magnitude`| float | Intrinsic brightness of the asteroid (lower = larger size) |
-| `hazardous` (Target) | integer | Binary label: 1 if classified as Potentially Hazardous, 0 otherwise |
+| `hazardous` (Target) | integer | Binary flag: 1 if classified as Potentially Hazardous, 0 otherwise |
 
 ---
 
@@ -56,25 +57,3 @@ Because the dataset is heavily imbalanced (~90% vs ~10%), models were compared p
 ### Key Findings
 * **The Accuracy Trap**: Random Forest and Standard Logistic Regression exceed 90% accuracy but suffer from extremely poor Recall, missing up to 92% of actual hazardous asteroids.
 * **Recall Optimization**: The **Balanced Logistic Regression** model (using `class_weight='balanced'`) successfully flags **92.04%** of hazardous asteroids, making it the most suitable model for a screening task where missing a real threat is highly critical.
-
----
-
-## 📁 Repository Structure
-```bash
-├── YBI_NASA_PROJECT.ipynb  # Main Jupyter notebook containing code & plots
-└── README.md               # Project documentation (this file)
-```
-
----
-
-## 🚀 How to Run the Notebook
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/your-username/nasa-asteroid-hazard-predictor.git
-   ```
-2. Navigate to the project folder:
-   ```bash
-   cd nasa-asteroid-hazard-predictor
-   ```
-3. Open the notebook in Jupyter or upload it to [Google Colab](https://colab.research.google.com/).
-4. Run all cells to execute the pipeline and render the visualizations.
